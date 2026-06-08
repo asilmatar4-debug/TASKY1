@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects Dashboard</title>
+  <link rel="stylesheet" href="../css/Projects Dashboard.css" />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+</head>
+<body>
+  <div class="dashboard">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="logo">
+        <span class="logo-main">TASK</span><span class="logo-dot">Y.</span>
+      </div>
+
+      <nav class="menu">
+        <a href="#" class="menu-item">Dashboard</a>
+
+        <a href="#" class="menu-item active">
+          <span class="icon-box">
+            <i class="fa-solid fa-table-cells-large"></i>
+          </span>
+          <span>Projects</span>
+        </a>
+
+        <a href="#" class="menu-item">Todo</a>
+        <a href="#" class="menu-item">Password</a>
+        <a href="#" class="menu-item logout">Log out</a>
+      </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+      <!-- Top Bar -->
+      <header class="topbar">
+        <div class="left-top">
+          <button class="menu-toggle">&#9776;</button>
+          <h1>Dashboard</h1>
+        </div>
+
+        <div class="search-box">
+          <input type="text" placeholder="Search Project ..." />
+        </div>
+
+        <div class="topbar-right">
+          <div class="profile">
+            <div class="profile-text">
+              <h4>Shahed Abdo</h4>
+              <p>UX / UI Designer</p>
+            </div>
+            <div class="avatar">👨</div>
+          </div>
+
+          <div class="profile">
+            <div class="profile-text">
+              <h4>Sawsan AlAjab</h4>
+              <p>Front End developer</p>
+            </div>
+            <div class="avatar">👨</div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Projects Section -->
+      <section class="projects-section">
+        <div class="projects-header">
+          <h2>Projects</h2>
+          <button class="add-btn">+Add</button>
+        </div>
+
+        <div class="projects-card"></div>
+      </section>
+
+    </main>
+  </div>
+</body>
+</html>

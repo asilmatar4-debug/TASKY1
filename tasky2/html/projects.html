@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects Management</title>
+  <link rel="stylesheet" href="../css/projects.css" />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+</head>
+<body>
+  <div class="dashboard-layout">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="logo">
+        <span class="logo-black">TASK</span><span class="logo-yellow">Y.</span>
+      </div>
+
+      <nav class="sidebar-menu">
+        <a href="index.html" class="menu-item">
+          <span class="menu-icon"><i class="fa-solid fa-table-cells-large"></i></span>
+          <span>Dashboard</span>
+        </a>
+
+        <a href="projects.html" class="menu-item active">
+          <span class="menu-icon"><i class="fa-solid fa-folder"></i></span>
+          <span>Projects</span>
+        </a>
+        <a href="about.html" class="menu-item">
+          <span class="menu-icon"><i class="fa-solid fa-circle-info"></i></span>
+          <span>About Us</span>
+        </a>
+        <a href="password-setting.html" class="menu-item">
+          <span class="menu-icon"><i class="fa-solid fa-lock"></i></span>
+          <span>Password</span>
+        </a>
+        <a href="login.html" class="menu-item">
+          <span class="menu-icon"><i class="fa-solid fa-right-from-bracket"></i></span>
+          <span>Log out</span>
+        </a>
+      </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <!-- Topbar -->
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="menu-toggle">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+          <h2>Dashboard</h2>
+        </div>
+
+        <div class="topbar-center">
+          <input type="text" placeholder="Search Project ..." />
+        </div>
+
+        <div class="topbar-right">
+          <div class="profile">
+            <div class="profile-text">
+              <h4>Shahed Abdo</h4>
+              <p>UX / UI Designer</p>
+            </div>
+            <div class="avatar">👨</div>
+          </div>
+
+          <div class="profile">
+            <div class="profile-text">
+              <h4>Sawsan AlAjab</h4>
+              <p>Front End developer</p>
+            </div>
+            <div class="avatar">👨</div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Projects Section -->
+      <section class="projects-section">
+        <div class="projects-header">
+          <h1>Projects</h1>
+          <button class="add-btn">+Add</button>
+        </div>
+
+        <div class="projects-card">
+          <div class="table-head">
+            <span>Folder</span>
+            <span>Name</span>
+            <span>Progress</span>
+            <span>action</span>
+          </div>
+
+          <div class="project-row">
+            <div class="folder-cell">
+              <div class="folder-icon">
+                <i class="fa-regular fa-folder"></i>
+              </div>
+            </div>
+
+            <div class="name-cell">Project one</div>
+
+            <div class="progress-cell">
+              <div class="progress-bar">
+                <span></span>
+              </div>
+            </div>
+
+            <div class="action-cell">
+              <button class="btn update-btn">update</button>
+              <button class="btn delete-btn">delete</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="../css/index.css" />
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+</head>
+<body>
+  <div class="dashboard-layout">
+    <!-- Sidebar -->
+    <aside class="sidebar">
+      <div class="logo">
+        <span class="logo-black">TASK</span><span class="logo-yellow">Y.</span>
+      </div>
+
+      <nav class="sidebar-menu">
+        <a href="index.html" class="menu-item active">
+          <span class="menu-icon">
+            <i class="fa-solid fa-table-cells-large"></i>
+          </span>
+          <span>Dashboard</span>
+        </a>
+
+        <a href="projects.html" class="menu-item">
+          <span class="menu-icon"><i class="fa-solid fa-folder"></i></span>
+          <span>Projects</span>
+        </a>
+        <a href="about.html" class="menu-item">
+          <span class="menu-icon"><i class="fa-solid fa-circle-info"></i></span>
+          <span>About Us</span>
+        </a>
+        <a href="password-setting.html" class="menu-item">
+          <span class="menu-icon"><i class="fa-solid fa-lock"></i></span>
+          <span>Password</span>
+        </a>
+        <a href="login.html" class="menu-item">
+          <span class="menu-icon"><i class="fa-solid fa-right-from-bracket"></i></span>
+          <span>Log out</span>
+        </a>
+      </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <!-- Topbar -->
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="menu-toggle">
+            <i class="fa-solid fa-bars"></i>
+          </button>
+          <h2>Dashboard</h2>
+        </div>
+
+        <div class="topbar-center">
+          <input type="text" placeholder="Search Project ..." />
+        </div>
+
+        <div class="topbar-right">
+          <div class="profile">
+            <div class="profile-text">
+              <h4>Shahed Abdo</h4>
+              <p>UX / UI Designer</p>
+            </div>
+            <div class="avatar">👨</div>
+          </div>
+
+          <div class="profile">
+            <div class="profile-text">
+              <h4>Sawsan AlAjab</h4>
+              <p>Front End developer</p>
+            </div>
+            <div class="avatar">👨</div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Page Content -->
+      <section class="content-area">
+        <div class="page-heading">
+          <h1>Today</h1>
+          <p>Mon 22, 2021 | 10:00 AM</p>
+        </div>
+
+        <!-- Stats -->
+        <div class="stats-cards">
+          <div class="stat-card">
+            <div class="card-head">
+              <h3>Weekly Activity</h3>
+              <i class="fa-solid fa-ellipsis-vertical"></i>
+            </div>
+            <div class="card-body">
+              <div class="stat-number">0%</div>
+              <div class="stat-icon">
+                <i class="fa-solid fa-down-left-and-up-right-to-center"></i>
+              </div>
+            </div>
+          </div>
+
+          <div class="stat-card">
+            <div class="card-head">
+              <h3>Work This Week</h3>
+              <i class="fa-solid fa-ellipsis-vertical"></i>
+            </div>
+            <div class="card-body">
+              <div class="stat-number">40:00:05</div>
+              <div class="stat-icon">
+                <i class="fa-regular fa-clock"></i>
+              </div>
+            </div>
+          </div>
+
+          <div class="stat-card">
+            <div class="card-head">
+              <h3>Project Worked</h3>
+              <i class="fa-solid fa-ellipsis-vertical"></i>
+            </div>
+            <div class="card-body">
+              <div class="stat-number">02</div>
+              <div class="stat-icon">
+                <i class="fa-regular fa-folder"></i>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom Cards -->
+        <div class="bottom-section">
+          <!-- Projects -->
+          <div class="bottom-card">
+            <div class="card-head">
+              <h3>Projects</h3>
+              <i class="fa-solid fa-ellipsis-vertical"></i>
+            </div>
+
+            <div class="project-list">
+              <div class="project-row">
+                <div class="project-name">
+                  <i class="fa-regular fa-folder"></i>
+                  <span>Project one</span>
+                </div>
+                <span class="project-time">00:40:00</span>
+                <div class="progress-bar"><span style="width: 75%;"></span></div>
+              </div>
+
+              <div class="project-row">
+                <div class="project-name">
+                  <i class="fa-regular fa-folder"></i>
+                  <span>Project Two</span>
+                </div>
+                <span class="project-time">00:10:00</span>
+                <div class="progress-bar"><span style="width: 55%;"></span></div>
+              </div>
+
+              <div class="project-row">
+                <div class="project-name">
+                  <i class="fa-regular fa-folder"></i>
+                  <span>Project Three</span>
+                </div>
+                <span class="project-time">00:20:00</span>
+                <div class="progress-bar"><span style="width: 60%;"></span></div>
+              </div>
+
+              <div class="project-row">
+                <div class="project-name">
+                  <i class="fa-regular fa-folder"></i>
+                  <span>Project Four</span>
+                </div>
+                <span class="project-time">00:30:00</span>
+                <div class="progress-bar"><span style="width: 80%;"></span></div>
+              </div>
+            </div>
+
+            <div class="view-all-wrap">
+              <a href="#" class="view-all-btn">View All</a>
+            </div>
+          </div>
+
+          <!-- Todo -->
+          <div class="bottom-card todo-card">
+            <div class="card-head">
+              <h3>TO DO</h3>
+              <i class="fa-solid fa-ellipsis-vertical"></i>
+            </div>
+
+            <div class="todo-headings">
+              <span>To Dos</span>
+              <span>Time</span>
+            </div>
+
+            <div class="project-list">
+              <div class="project-row">
+                <div class="project-name">
+                  <i class="fa-regular fa-folder"></i>
+                  <span>Creating Wireframe</span>
+                </div>
+                <span class="project-time">00:40:00</span>
+                <div class="progress-bar"><span style="width: 75%;"></span></div>
+              </div>
+
+              <div class="project-row">
+                <div class="project-name">
+                  <i class="fa-regular fa-folder"></i>
+                  <span>Research Development</span>
+                </div>
+                <span class="project-time">00:20:00</span>
+                <div class="progress-bar"><span style="width: 50%;"></span></div>
+              </div>
+            </div>
+
+            <div class="view-all-wrap">
+              <a href="#" class="view-all-btn">View All</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
